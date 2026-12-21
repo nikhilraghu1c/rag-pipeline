@@ -16,6 +16,7 @@ const results = await qdrantClient.query("items", {
     },
     with_payload: true, // Include payload data (item name, description, price, category) in the search results
     limit: 5,
+    score_threshold: 0.5, // Filter results based on a minimum score threshold
 });
 
 // Log the search results, including item name, score, description, and price
