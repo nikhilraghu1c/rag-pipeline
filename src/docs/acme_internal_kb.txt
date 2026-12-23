@@ -1,0 +1,845 @@
+ACME TECHNOLOGIES PVT. LTD. - INTERNAL KNOWLEDGE BASE
+Synthetic corpus for RAG learning. The company, people, numbers and policies are ALL FICTIONAL.
+Corpus version 1.0 | Generated 2026-12-23
+
+INDEX (navigation page, not a policy document)
+ID           | Title                                         | Access         | Status
+ACME-GEN-001 | Company Overview and Team Structure           | all-employees  | ACTIVE
+ACME-GEN-002 | Knowledge Base Organisation and Access Levels | all-employees  | ACTIVE
+ACME-HR-001  | Leave Policy                                  | all-employees  | ACTIVE
+ACME-HR-002  | Hybrid Work Policy                            | all-employees  | ACTIVE
+ACME-HR-003  | Expense Reimbursement Policy                  | all-employees  | ACTIVE
+ACME-IT-001  | IT Helpdesk and Device Policy                 | all-employees  | ACTIVE
+ACME-IT-002  | Access Request and Offboarding Standard       | all-employees  | ACTIVE
+ACME-SEC-001 | Information Security and Data Classification  | all-employees  | ACTIVE
+ACME-SEC-002 | Security Incident Response Runbook            | team-security  | ACTIVE
+ACME-SEC-003 | Secrets Management and Rotation Standard      | team-security  | ACTIVE
+ACME-ENG-001 | On-Call Policy                                | engineering    | ACTIVE
+ACME-ENG-002 | Incident Severity and SLA Matrix              | engineering    | ACTIVE
+ACME-ENG-003 | Escalation Matrix                             | engineering    | ACTIVE
+ACME-ENG-004 | Kubernetes Platform Standards                 | engineering    | ACTIVE
+ACME-ENG-005 | Deployment and Release Policy                 | engineering    | ACTIVE
+ACME-ENG-006 | Runbook: Pod CrashLoopBackOff                 | engineering    | ACTIVE
+ACME-ENG-007 | Runbook: PostgreSQL Failover                  | team-platform  | ACTIVE
+ACME-ENG-008 | Runbook: High API Latency                     | engineering    | ACTIVE
+ACME-ENG-009 | Service Ownership Directory                   | engineering    | ACTIVE
+ACME-ENG-010 | Cloud Cost and Budget Guidelines              | engineering    | ACTIVE
+ACME-ENG-011 | On-Call Policy and SLA v2.0                   | engineering    | SUPERSEDED
+ACME-PM-001  | Postmortem: Checkout Outage 2025-11-14        | engineering    | ACTIVE
+ACME-PM-002  | Postmortem: Certificate Expiry 2026-02-03     | engineering    | ACTIVE
+ACME-HR-004  | Compensation Bands                            | restricted-hr  | ACTIVE
+
+
+==========================================================================
+DOCUMENT ID: ACME-GEN-001
+TITLE: Company Overview and Team Structure
+OWNER: People and Culture
+ACCESS: all-employees
+VERSION: 2.0
+EFFECTIVE DATE: 2026-01-01
+STATUS: ACTIVE
+==========================================================================
+
+1. About Acme
+Acme Technologies Pvt. Ltd. ("Acme") is a software company founded in 2016. Its headquarters are in Pune, India, and it has a second office in Bengaluru. As of December 2026 Acme has about 450 employees.
+
+2. Products
+- AcmeCart: a checkout platform for online merchants.
+- AcmePay: a payment gateway used by AcmeCart and by external merchants.
+- AcmeInsights: analytics dashboards for merchants.
+
+3. Teams and leaders
+Team                          | Head                                | Focus
+Platform Engineering          | Neha Deshpande (Engineering Manager)| Kubernetes, CI/CD, databases, observability, auth-service
+Payments Engineering          | Aditya Verma (Engineering Manager)  | checkout-service, payments-api, batch-recon
+Data Engineering              | Priya Nair (Engineering Manager)    | search-service, reporting-service, analytics pipelines
+Mobile                        | Karan Malhotra (Engineering Manager)| Android and iOS apps
+Customer Support Engineering  | Ishita Bose (Engineering Manager)   | admin-portal, merchant support tooling
+Security                      | Farhan Sheikh (Security Lead)       | security operations, secrets, compliance
+IT and Infrastructure Support | Kavita Rao (Head of IT)             | laptops, helpdesk, access
+People and Culture (HR)       | Sandeep Joshi (Head of HR)          | hiring, policies, payroll
+Finance                       | Anita Menon (CFO)                   | budgets, expenses
+Leadership: CTO Vikram Sethi; VP Engineering Meera Iyer; Director of Engineering Rohan Kulkarni. Legal counsel: Ritu Banerjee.
+
+4. Service tiers
+Every production service has a tier that decides how strictly it is run.
+- Tier 1: revenue-critical, customer-facing services (checkout-service, payments-api, auth-service).
+- Tier 2: important supporting services (notification-service, search-service, reporting-service).
+- Tier 3: internal tools and batch jobs (admin-portal, batch-recon).
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-GEN-001 v2.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-GEN-002
+TITLE: Knowledge Base Organisation and Access Levels
+OWNER: IT and Infrastructure Support
+ACCESS: all-employees
+VERSION: 1.1
+EFFECTIVE DATE: 2026-02-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Access levels
+Every document in this knowledge base carries an ACCESS label.
+- all-employees: every Acme employee.
+- engineering: members of Platform, Payments, Data, Mobile and Customer Support Engineering, plus the Security team.
+- team-platform: Platform Engineering only, plus the Director of Engineering, VP Engineering and CTO.
+- team-security: the Security team only, plus the CTO.
+- restricted-hr: the Head of HR, HR Business Partners, the CFO and the CEO.
+
+2. Who sees what
+Executives (VP Engineering, CTO) may view all documents except restricted-hr. Access to a document is decided by the label on the document, never by what a person asks in chat.
+
+3. Document status
+- ACTIVE: the current version. Use this.
+- SUPERSEDED: replaced by a newer version. Kept for history only. Never quote it as current policy.
+- DRAFT: not approved yet.
+
+4. Reporting a wrong answer
+If an answer from the assistant looks wrong, use the thumbs-down button and the owning team will be notified.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-GEN-002 v1.1
+
+
+==========================================================================
+DOCUMENT ID: ACME-HR-001
+TITLE: Leave Policy
+OWNER: People and Culture
+ACCESS: all-employees
+VERSION: 4.0
+EFFECTIVE DATE: 2026-01-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Leave entitlements (per calendar year)
+Leave type        | Entitlement      | Rules
+Earned Leave (EL) | 18 days          | Accrues 1.5 days per month. Maximum 10 days can be carried forward to the next year.
+Casual Leave (CL) | 8 days           | Cannot be carried forward. Maximum 3 consecutive days at a time.
+Sick Leave (SL)   | 10 days          | A medical certificate is required if sick leave exceeds 2 consecutive days.
+Maternity leave   | 26 weeks         | For the first two children. 12 weeks from the third child.
+Paternity leave   | 10 working days  | Must be taken within 6 months of the birth.
+Bereavement leave | 5 days           | For loss of an immediate family member.
+Marriage leave    | 5 days           | Once during employment.
+
+2. Holidays
+Acme declares 12 company holidays each year plus 2 floating holidays. Employees choose floating holidays from the published list by 31 January.
+
+3. Applying for leave
+- Apply in PeopleHub.
+- Give at least 3 working days notice for any leave longer than 2 days.
+- Earned Leave of more than 5 consecutive days needs approval from both the manager and HR.
+- Unused Casual Leave and Sick Leave lapse at year end and are not encashed.
+- At exit, unused Earned Leave is encashed at basic salary divided by 30 per day.
+
+4. Probation
+Employees in their first 6 months (probation) can use Casual Leave and Sick Leave. Earned Leave can be used after confirmation.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-HR-001 v4.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-HR-002
+TITLE: Hybrid Work Policy
+OWNER: People and Culture
+ACCESS: all-employees
+VERSION: 2.1
+EFFECTIVE DATE: 2026-03-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Office days
+Acme follows a hybrid model. Employees work from the office 3 days a week. The anchor days are Tuesday, Wednesday and Thursday, when whole teams are expected in the office.
+
+2. Core hours
+Core collaboration hours are 11:00 to 16:00 IST. Meetings should be scheduled inside core hours where possible.
+
+3. Fully remote days
+With manager approval, an employee may work fully remotely for up to 20 days per calendar year in addition to the hybrid schedule.
+
+4. Home office support
+- One-time home office stipend of Rs 15,000, available after 6 months of service.
+- Internet reimbursement of Rs 1,000 per month against a bill.
+
+5. Working hours
+A standard working day is 9 hours including breaks.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-HR-002 v2.1
+
+
+==========================================================================
+DOCUMENT ID: ACME-HR-003
+TITLE: Expense Reimbursement Policy
+OWNER: Finance
+ACCESS: all-employees
+VERSION: 3.2
+EFFECTIVE DATE: 2026-04-01
+STATUS: ACTIVE
+==========================================================================
+
+1. General rules
+- Submit claims in PeopleHub within 30 days of the expense. Late claims need approval from the Head of Department.
+- A receipt is mandatory for any single expense above Rs 500.
+- Reimbursement is paid into the payroll bank account within 10 working days of final approval.
+
+2. Approval limits
+Claim amount                     | Approver
+Up to Rs 25,000                  | Reporting manager
+Rs 25,001 to Rs 1,00,000         | Director or Head of Department
+Above Rs 1,00,000                | CFO
+
+3. Travel
+- Flights: economy class. Business class is allowed only for flights longer than 6 hours and needs VP approval.
+- Local travel: ride-hailing cabs are allowed. Own car is reimbursed at Rs 9 per km; own two-wheeler at Rs 4 per km.
+- Meals on domestic travel days: Rs 1,200 per day. International travel: USD 60 per day.
+
+4. Hotel limits per night
+City tier | Cities                                                        | Limit per night
+Tier A    | Mumbai, Delhi NCR, Bengaluru, Chennai, Hyderabad, Kolkata     | Rs 7,500
+Tier B    | Pune, Ahmedabad, Jaipur, Kochi, Chandigarh and similar        | Rs 5,000
+Tier C    | All other cities                                              | Rs 3,000
+
+-- Page 1 of 2 --
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-HR-003 v3.2
+
+5. Client entertainment
+Maximum Rs 3,000 per person per event. Pre-approval from the Director is required.
+
+6. Learning budget
+Each engineer has a learning budget of Rs 40,000 per year for courses, books and conferences. Unused budget does not carry forward.
+
+-- Page 2 of 2 --
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-HR-003 v3.2
+
+
+==========================================================================
+DOCUMENT ID: ACME-IT-001
+TITLE: IT Helpdesk and Device Policy
+OWNER: IT and Infrastructure Support
+ACCESS: all-employees
+VERSION: 2.0
+EFFECTIVE DATE: 2026-02-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Helpdesk
+- Hours: Monday to Saturday, 08:00 to 20:00 IST.
+- Channels: Slack #it-help, tickets in DeskPilot, phone +91-20-5550-0100.
+- For urgent issues (cannot work, or a suspected security problem) call the phone line.
+
+2. Accounts and passwords
+- Reset your password yourself at sso.acme.example.
+- Passwords must be at least 14 characters and expire every 180 days.
+- Multi-factor authentication (MFA) is mandatory for all accounts.
+- An account locks after 5 failed attempts. It unlocks after 30 minutes, or sooner through the helpdesk after identity verification.
+
+3. Laptops
+- Engineers get a 14-inch MacBook Pro. Other roles get a 13-inch MacBook Air.
+- Laptops are refreshed every 3 years.
+- New joiners receive their laptop on day 1.
+
+4. Lost or stolen devices
+Report a lost or stolen laptop or phone to the IT helpdesk AND to security@acme.example within 2 hours. IT will remotely wipe the device. For theft, also file a police complaint (FIR).
+
+5. Network and software
+- AcmeConnect VPN is required to reach any internal system. Split tunnelling is disabled.
+- Install software only from the approved catalogue, AppShelf.
+- USB mass storage is blocked by default.
+- Personal cloud storage must not be used for work files.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-IT-001 v2.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-IT-002
+TITLE: Access Request and Offboarding Standard
+OWNER: IT and Infrastructure Support
+ACCESS: all-employees
+VERSION: 1.4
+EFFECTIVE DATE: 2026-05-01
+STATUS: ACTIVE
+==========================================================================
+
+1. How to request access
+Raise an Access Request ticket in DeskPilot. The ticket is routed to the approvers listed below.
+
+Access type                          | Approvers                                     | Maximum duration              | Provisioning SLA
+Standard SaaS tools                  | Manager                                       | Permanent                     | 1 business day
+Source code (write access)           | Manager and repository owner                  | While in the team             | 1 business day
+Staging cluster                      | Manager                                       | 90 days, renewable            | 1 business day
+Production cluster, read-only        | Manager and service owner                     | 30 days, renewable            | 4 business hours
+Production cluster, write or exec    | Service owner, Engineering Manager, Security  | 8 hours (just-in-time)        | 2 hours
+Production database                  | Service owner and Security                    | 8 hours (just-in-time)        | 2 hours
+
+Production database sessions are recorded.
+
+2. Reviews
+Managers review their team's access every quarter. Access unused for 60 days is revoked automatically.
+
+3. Offboarding
+- All access is revoked within 2 hours after the last working day ends.
+- Laptops and other devices must be returned within 5 working days.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-IT-002 v1.4
+
+
+==========================================================================
+DOCUMENT ID: ACME-SEC-001
+TITLE: Information Security and Data Classification Policy
+OWNER: Security
+ACCESS: all-employees
+VERSION: 3.0
+EFFECTIVE DATE: 2026-01-15
+STATUS: ACTIVE
+==========================================================================
+
+1. Data classification
+Level        | Examples                                              | Handling rules
+Public       | Marketing pages, published docs                        | No restrictions
+Internal     | Internal wiki pages, org charts                        | Share only inside Acme
+Confidential | Contracts, roadmaps, non-public financials             | Share only through approved tools, with need-to-know
+Restricted   | Customer card data, authentication secrets, customer personal identifiers, salary data | Only on Acme-managed devices, always encrypted. Never in Slack, email or screenshots.
+
+2. Card data
+Customer card numbers are never stored outside the tokenisation vault. Acme is PCI DSS compliant. Employees must never copy card numbers into tickets, chats or documents.
+
+3. Phishing
+Report suspicious emails with the Report Phish button or by forwarding to phishing@acme.example. Do not click links or open attachments first.
+
+4. Reporting incidents
+Report any suspected data exposure or security incident within 1 hour of noticing it, to security@acme.example or in Slack #sec-report.
+
+5. Training
+All employees complete security awareness training by 31 March every year.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-SEC-001 v3.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-SEC-002
+TITLE: Security Incident Response Runbook
+OWNER: Security
+ACCESS: team-security
+VERSION: 2.2
+EFFECTIVE DATE: 2026-03-15
+STATUS: ACTIVE
+==========================================================================
+
+1. Classification
+Any suspected exposure of customer data or credentials is automatically treated as Sev1.
+
+2. Response steps
+Phase 1 - Triage: Security on-call acknowledges the alert within 10 minutes and confirms whether it is real.
+Phase 2 - Command: The Security Lead (Farhan Sheikh) or a delegate becomes Security Incident Commander (SIC). All communication goes through the SIC.
+Phase 3 - Containment: Revoke affected credentials, isolate affected hosts, block malicious IPs.
+Phase 4 - Evidence: Snapshot disks and export logs to the write-once bucket acme-sec-evidence before changing anything.
+Phase 5 - Recovery: Rotate all secrets that may have been exposed, restore from clean state, monitor for 72 hours.
+Phase 6 - Review: Write a postmortem within 5 working days.
+
+3. Notifications
+- Legal (Ritu Banerjee) must be informed within 1 hour of a suspected data exposure.
+- Legal decides whether the incident is reportable. For reportable cyber incidents Acme reports to CERT-In within 6 hours of noticing the incident.
+- The decision to notify customers is made jointly by the CTO and Legal.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-SEC-002 v2.2
+
+
+==========================================================================
+DOCUMENT ID: ACME-SEC-003
+TITLE: Secrets Management and Rotation Standard
+OWNER: Security
+ACCESS: team-security
+VERSION: 1.6
+EFFECTIVE DATE: 2026-02-20
+STATUS: ACTIVE
+==========================================================================
+
+1. Rotation schedule
+Secret type                    | Rotation interval                                   | Owner
+Third-party API keys           | 90 days                                              | Service owner
+Database credentials           | 60 days, automatic through AcmeVault                 | Platform
+Service-to-service tokens      | 24 hours (short-lived)                               | Platform
+Public TLS certificates        | Renew 30 days before expiry; alerts at 30, 14 and 7 days | Platform
+Payment token signing keys     | 12 months, key ceremony with 2 key custodians        | Security
+
+2. Break-glass credentials
+Break-glass credentials are stored sealed in AcmeVault. Opening them needs two approvers: the Security Lead and either the VP Engineering or the CTO. Every use triggers a Sev1 review and all used credentials must be rotated within 24 hours.
+
+3. Rules
+- No secrets in git. Commit scanning blocks pushes that contain secrets.
+- A lost or leaked secret must be rotated immediately.
+- Kubernetes workloads read secrets only from AcmeVault. Plain Kubernetes Secrets in git are prohibited.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-SEC-003 v1.6
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-001
+TITLE: On-Call Policy
+OWNER: Engineering (Director of Engineering)
+ACCESS: engineering
+VERSION: 3.1
+EFFECTIVE DATE: 2026-04-01
+STATUS: ACTIVE
+SUPERSEDES: ACME-ENG-011 (On-Call Policy and SLA v2.0)
+==========================================================================
+
+1. Rotation
+- On-call rotations are weekly. Handover happens every Monday at 10:00 IST.
+- Each rotation has a primary and a secondary engineer.
+- A team that owns a Tier 1 service must have at least 5 engineers in its rotation.
+- No engineer may be primary on-call more than 1 week in every 5.
+- Engineers join a rotation after 3 months at Acme and after shadowing 2 rotations.
+
+2. Coverage hours by tier
+Service tier | Coverage
+Tier 1       | 24x7, every day
+Tier 2       | 08:00 to 22:00 IST, every day
+Tier 3       | Monday to Friday, 09:00 to 18:00 IST. No out-of-hours paging.
+
+3. Tools and channels
+- Alerts and paging use PulseAlert.
+- The shared war room channel is #oncall-war-room.
+- Each incident gets its own channel named #inc-YYYYMMDD-short-name.
+- Handover notes are posted in #oncall-handover.
+
+4. Compensation
+On-call role                                  | Allowance
+Primary, per week                             | Rs 12,000
+Secondary, per week                           | Rs 6,000
+Call-out on a weekend or holiday (>30 minutes of work) | Rs 2,000 per incident
+
+Comp-off rule: an engineer who is paged between 00:00 and 06:00 IST and works more than 60 minutes in total on that page earns 1 compensatory day off, to be taken within 30 days.
+
+-- Page 1 of 2 --
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-001 v3.1
+
+5. Swaps
+Swap shifts by creating an override in PulseAlert. Tell your Engineering Manager at least 24 hours in advance.
+
+6. Expectations
+The on-call engineer must have a laptop and reliable internet, and must acknowledge pages within the SLA for the incident severity (see ACME-ENG-002).
+
+-- Page 2 of 2 --
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-001 v3.1
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-002
+TITLE: Incident Severity and SLA Matrix
+OWNER: Engineering (Director of Engineering)
+ACCESS: engineering
+VERSION: 3.1
+EFFECTIVE DATE: 2026-04-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Severity definitions
+- Sev1: complete outage of a customer-facing Tier 1 service, any data loss, or any security breach.
+- Sev2: major degradation affecting more than 10 percent of customers, or a Tier 1 service badly degraded.
+- Sev3: minor degradation with a workaround available.
+- Sev4: cosmetic issue or low-impact problem, including internal tools.
+
+2. SLA matrix
+Severity | Acknowledge (on-call)    | Stakeholder updates        | Status page update | Resolution target     | Incident Commander
+Sev1     | 10 minutes               | Every 30 minutes           | Within 20 minutes  | 4 hours               | Mandatory
+Sev2     | 30 minutes               | Every 60 minutes           | Within 1 hour      | 12 hours              | Mandatory if longer than 2 hours
+Sev3     | 4 business hours         | Daily                      | Not required       | 3 business days       | Not needed
+Sev4     | Next business day        | Weekly                     | Not required       | 10 business days      | Not needed
+
+3. Rules
+- Anyone can declare an incident.
+- A severity can be raised by anyone, but only the Incident Commander can lower it.
+- Severity is decided by customer impact, not by how hard the fix is.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-002 v3.1
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-003
+TITLE: Escalation Matrix
+OWNER: Engineering (Director of Engineering)
+ACCESS: engineering
+VERSION: 3.1
+EFFECTIVE DATE: 2026-04-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Escalation levels
+Level | Role                                   | Sev1 trigger                                              | Sev2 trigger
+L1    | Primary on-call                        | Paged immediately                                         | Paged immediately
+L2    | Secondary on-call                      | Paged if no acknowledgement within 10 minutes             | Paged if no acknowledgement within 30 minutes
+L3    | Engineering Manager of the owning team | Notified when Sev1 is declared                            | Notified if unresolved after 2 hours
+L4    | Director of Engineering (Rohan Kulkarni)| Notified within 15 minutes of declaration                | Notified if unresolved after 6 hours
+L5    | VP Engineering (Meera Iyer)            | Notified within 30 minutes of declaration                 | Notified only if unresolved after 12 hours
+L6    | CTO (Vikram Sethi)                     | Sev1 unresolved after 2 hours, or any customer data exposure | Not applicable
+L7    | CEO (through the CTO only)             | Sev1 unresolved after 4 hours, or regulatory or media exposure | Not applicable
+
+2. Notes
+- Escalations are sent through PulseAlert escalation policies. Personal phone numbers are used only if PulseAlert fails; the phone tree is kept in the On-Call Directory, which is not part of this document.
+- For security incidents the Security Lead joins as an additional L3.
+- Sev3 and Sev4 are handled through the normal ticket queue and are not escalated.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-003 v3.1
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-004
+TITLE: Kubernetes Platform Standards
+OWNER: Platform Engineering
+ACCESS: engineering
+VERSION: 2.4
+EFFECTIVE DATE: 2026-06-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Clusters
+Environment | Cluster name         | Region
+Production  | acme-prod-aps1       | ap-south-1 (Mumbai), primary
+Production DR | acme-prod-aps2     | ap-south-2 (Hyderabad), disaster recovery
+Staging     | acme-stg-aps1        | ap-south-1
+Development | acme-dev-aps1        | ap-south-1
+
+2. Kubernetes versions
+- Production clusters run Kubernetes 1.34.x only.
+- Staging runs 1.35.x to validate the next upgrade.
+- Version 1.33 and older are prohibited. An exception needs written approval from the Platform Engineering Manager.
+- Platform upgrades production to the next minor version once per quarter, after at least 60 days of validation in staging.
+
+3. Namespaces and labels
+- Namespace format: acme-<env>-<team>-<service>, for example acme-prod-payments-checkout. Valid env values are dev, stg and prod.
+- Every workload must carry the labels app, team, tier, owner and cost-center.
+
+4. Resources
+- Requests and limits are mandatory on every container. Upstream Kubernetes has no such requirement; Acme enforces it.
+- If a team does not set values, a LimitRange applies defaults: request 100m CPU and 128Mi memory, limit 500m CPU and 512Mi memory.
+- The maximum per container without approval is 4 CPU and 8Gi memory. Anything higher needs approval from the owning team's Engineering Manager and Platform Engineering.
+
+-- Page 1 of 2 --
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-004 v2.4
+
+5. Replicas and availability
+Tier   | Minimum replicas | Placement
+Tier 1 | 3                | Spread across 3 availability zones, PodDisruptionBudget with maxUnavailable 1
+Tier 2 | 2                | Spread across 2 availability zones
+Tier 3 | 1                | No requirement
+
+6. Images
+- Images come only from registry.acme.internal.
+- Reference images by immutable digest. The latest tag is prohibited.
+
+7. Networking and secrets
+- All external traffic enters through the EdgeGate API gateway.
+- NodePort and LoadBalancer services are prohibited in production.
+- Secrets are read only from AcmeVault (see ACME-SEC-003).
+
+8. Production access
+kubectl exec and write access in production require just-in-time access, valid for 8 hours (see ACME-IT-002).
+
+-- Page 2 of 2 --
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-004 v2.4
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-005
+TITLE: Deployment and Release Policy
+OWNER: Platform Engineering
+ACCESS: engineering
+VERSION: 2.0
+EFFECTIVE DATE: 2026-05-15
+STATUS: ACTIVE
+==========================================================================
+
+1. Deployment windows
+- Tier 1 and Tier 2 production deployments: Monday to Thursday, 10:00 to 16:00 IST.
+- Tier 3 deployments: any weekday, 10:00 to 18:00 IST.
+
+2. Freeze periods
+- Weekly freeze: from Friday 14:00 IST to Monday 09:00 IST.
+- Annual holiday freeze: 20 December to 2 January.
+- Sale freeze: from 3 days before until 1 day after the annual Acme Mega Sale week, announced by Product by 1 October each year.
+- During a freeze only emergency hotfixes are allowed. A hotfix needs the approval of the owning team's Engineering Manager and the Director of Engineering. During the holiday freeze only Sev1 fixes qualify.
+
+3. Approvals and canary
+Tier   | Approvals                                              | Canary
+Tier 1 | 2 approvals, one from an engineer outside the author's squad; all automated tests green | 10 percent of traffic for 30 minutes
+Tier 2 | 1 approval                                             | 10 percent of traffic for 15 minutes
+Tier 3 | 1 approval                                             | None
+
+A canary is promoted only if the error rate stays below 1 percent and p95 latency stays within 20 percent of baseline.
+
+4. Rollback
+- Deployments roll back automatically if the error rate exceeds 2 percent for 5 consecutive minutes.
+- The on-call engineer may roll back any deployment without extra approval.
+
+5. Database migrations
+Migrations must be backward compatible, are released separately from application changes, and must be reviewed by a Platform DBA.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-005 v2.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-006
+TITLE: Runbook: Pod CrashLoopBackOff
+OWNER: Platform Engineering
+ACCESS: engineering
+VERSION: 1.3
+EFFECTIVE DATE: 2026-03-10
+STATUS: ACTIVE
+==========================================================================
+
+Symptom: a pod keeps restarting and shows CrashLoopBackOff.
+
+Steps
+1. List pods: kubectl get pods -n <namespace>
+2. Inspect the pod: kubectl describe pod <pod> -n <namespace>. Look at Last State and Reason. Exit code 137 with reason OOMKilled means the container ran out of memory. Exit code 1 usually means the application crashed.
+3. Read the logs of the previous run: kubectl logs <pod> -n <namespace> --previous
+4. Check recent deployments: kubectl rollout history deployment/<name> -n <namespace>
+5. If a deployment in the last 60 minutes matches the start of the problem, roll back: kubectl rollout undo deployment/<name> -n <namespace>
+6. If the cause is OOMKilled, raise the memory limit, up to the 8Gi maximum allowed without approval (see ACME-ENG-004).
+7. If the cause is a missing configuration or secret, check that AcmeVault synchronisation is healthy.
+
+Rules
+- Do not delete pods of Tier 1 services in production without Incident Commander approval.
+- kubectl exec in production needs just-in-time access (see ACME-IT-002).
+- If a Tier 1 service is not recovered within 15 minutes, escalate according to ACME-ENG-003.
+- Post updates in the incident channel.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-006 v1.3
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-007
+TITLE: Runbook: PostgreSQL Failover
+OWNER: Platform Engineering
+ACCESS: team-platform
+VERSION: 1.5
+EFFECTIVE DATE: 2026-04-20
+STATUS: ACTIVE
+==========================================================================
+
+Cluster: pg-core-prod (1 primary and 2 replicas, managed by Patroni).
+
+Targets and alerts
+- RPO (maximum data loss): 5 minutes. RTO (maximum downtime): 15 minutes.
+- Replication lag alerts: warning at 30 seconds, critical at 120 seconds.
+- Automatic failover happens when the primary is unreachable for 30 seconds.
+
+Manual failover (planned switchover)
+1. Get approval from the Incident Commander.
+2. Check that replica lag is below 30 seconds: patronictl list
+3. Run: patronictl switchover --cluster pg-core-prod
+4. Verify that applications reconnect and error rates return to normal.
+5. Post the result in the incident channel.
+6. Rebuild the old primary as a replica.
+
+Rules
+- Only members of the Platform DBA rotation may run a switchover.
+- If replication lag is above 120 seconds, do not fail over without approval from the Director of Engineering, because data may be lost.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-007 v1.5
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-008
+TITLE: Runbook: High API Latency
+OWNER: Platform Engineering
+ACCESS: engineering
+VERSION: 1.1
+EFFECTIVE DATE: 2026-05-05
+STATUS: ACTIVE
+==========================================================================
+
+Thresholds (p95 latency)
+Level    | Condition                                        | Action
+Warning  | p95 above 800 ms for 5 minutes                   | Notify the owning team channel
+Critical | p95 above 1,500 ms for 5 minutes                 | Automatically opens a Sev2
+Sev1     | checkout-service p95 above 3,000 ms              | Declare Sev1
+
+Steps
+1. Open the API Overview dashboard at grafana.acme.internal.
+2. Check for deployments in the last 2 hours. If one correlates, roll back (see ACME-ENG-005).
+3. Check the PG Slow Queries dashboard for queries slower than 500 ms.
+4. Check partner and downstream latencies.
+5. Check the cache hit rate. It should be above 85 percent. If it is below 70 percent, investigate Redis.
+6. Scale out. The HPA maximum is 3 times the default replica count.
+7. For checkout-service, the on-call engineer may enable the feature flag checkout.degraded_mode, which turns off product recommendations to reduce load.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-008 v1.1
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-009
+TITLE: Service Ownership Directory
+OWNER: Platform Engineering
+ACCESS: engineering
+VERSION: 5.0
+EFFECTIVE DATE: 2026-11-01
+STATUS: ACTIVE
+==========================================================================
+
+Service              | Tier | Owning team          | Slack channel        | Availability SLO (monthly)
+checkout-service     | 1    | Payments             | #oncall-payments     | 99.95 percent
+payments-api         | 1    | Payments             | #oncall-payments     | 99.95 percent
+auth-service         | 1    | Platform             | #oncall-platform     | 99.95 percent
+notification-service | 2    | Platform             | #oncall-platform     | 99.9 percent
+search-service       | 2    | Data                 | #oncall-data         | 99.9 percent
+reporting-service    | 2    | Data                 | #oncall-data         | 99.9 percent
+admin-portal         | 3    | Support Engineering  | #team-support-eng    | 99.5 percent
+batch-recon          | 3    | Payments             | #oncall-payments     | 99.5 percent
+
+Error budget rule: if a Tier 1 service uses more than 50 percent of its monthly error budget before the 15th of the month, feature releases for that service are paused until reliability work is done.
+
+Every certificate and partner integration must have a named owner in this directory.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-009 v5.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-010
+TITLE: Cloud Cost and Budget Guidelines
+OWNER: Platform Engineering and Finance
+ACCESS: engineering
+VERSION: 1.2
+EFFECTIVE DATE: 2026-07-01
+STATUS: ACTIVE
+==========================================================================
+
+1. Monthly cloud budgets
+Team                  | Monthly budget
+Platform Engineering  | Rs 42 lakh
+Payments Engineering  | Rs 35 lakh
+Data Engineering      | Rs 28 lakh
+Mobile                | Rs 6 lakh
+Customer Support Eng. | Rs 4 lakh
+
+2. Alerts
+- A warning goes to the Engineering Manager at 80 percent of budget.
+- An alert goes to the Director of Engineering at 100 percent.
+
+3. Rules
+- Non-production clusters scale down between 21:00 and 07:00 IST and on weekends.
+- Spot instances are allowed for batch and Tier 3 workloads only, never for Tier 1.
+- New non-production resources expire automatically after 14 days unless tagged keep-until.
+- Every cloud resource needs the tags team, service, env and cost-center.
+- Platform buys 1-year committed capacity to cover about 60 percent of baseline usage.
+
+4. Review
+A FinOps review takes place on the first Thursday of every month at 16:00 IST.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-010 v1.2
+
+
+==========================================================================
+DOCUMENT ID: ACME-ENG-011
+TITLE: On-Call Policy and SLA v2.0
+OWNER: Engineering (Director of Engineering)
+ACCESS: engineering
+VERSION: 2.0
+EFFECTIVE DATE: 2025-01-01
+END DATE: 2026-03-31
+STATUS: SUPERSEDED (replaced by ACME-ENG-001 v3.1 and ACME-ENG-002 v3.1 on 2026-04-01)
+==========================================================================
+
+This document is kept for history. Do not use it as current policy.
+
+SLA matrix (old)
+Severity | Acknowledge        | Resolution target
+Sev1     | 15 minutes         | 6 hours
+Sev2     | 1 hour             | 12 hours
+Sev3     | Next business day  | 5 business days
+
+On-call allowance (old)
+- Primary: Rs 10,000 per week.
+- Secondary: Rs 5,000 per week.
+- There was no comp-off rule for night pages.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-ENG-011 v2.0 (SUPERSEDED)
+
+
+==========================================================================
+DOCUMENT ID: ACME-PM-001
+TITLE: Postmortem: Checkout Outage on 2025-11-14
+OWNER: Payments Engineering
+ACCESS: engineering
+VERSION: 1.0
+EFFECTIVE DATE: 2025-11-21
+STATUS: ACTIVE
+==========================================================================
+
+Summary
+On 14 November 2025 checkout-service had a Sev1 outage for 52 minutes, from 14:07 to 14:59 IST. About 38 percent of checkout attempts failed, which is approximately 9,400 failed attempts.
+
+Root cause
+A change to the Helm values override reduced the database connection pool maximum for checkout-service from 200 to 20. The value 20 was meant for staging and was copied into the production override file. The change went to all pods at once, without a canary. Under load the connection pool ran out and requests failed.
+
+Timeline (IST)
+14:02 | Change deployed to all checkout-service pods
+14:07 | Connection pool exhaustion begins, error rate climbs
+14:13 | Alert fires (error rate above 5 percent). Detection took 6 minutes.
+14:16 | Primary on-call (Payments) acknowledges
+14:21 | Sev1 declared
+14:38 | Root cause found: pool maximum was 20 instead of 200
+14:46 | Rollback started
+14:59 | Error rate back to normal, incident resolved
+
+Action items
+ID   | Action                                                          | Owner     | Status
+AI-1 | Add schema validation for Helm values files                     | Platform  | Done
+AI-2 | Make a 10 percent, 30 minute canary mandatory for Tier 1 releases | Platform  | Done (now in ACME-ENG-005)
+AI-3 | Alert on connection pool saturation                              | Payments  | Done
+AI-4 | Shorten the error-rate alert window to 2 minutes                 | Payments  | Done
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-PM-001 v1.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-PM-002
+TITLE: Postmortem: Certificate Expiry on 2026-02-03
+OWNER: Platform Engineering
+ACCESS: engineering
+VERSION: 1.0
+EFFECTIVE DATE: 2026-02-10
+STATUS: ACTIVE
+==========================================================================
+
+Summary
+On 3 February 2026 the TLS certificate used for the partner bank integration (BankConnect) expired at 03:12 IST. The incident was a Sev2 and lasted 2 hours 40 minutes, until 05:52 IST. About 7 percent of transactions failed.
+
+Root cause
+The renewal reminder emails were sent to the mailbox of a former employee. There was no automated expiry monitoring for partner-facing certificates.
+
+Action items
+ID   | Action                                                              | Owner     | Status
+AI-1 | Send renewal reminders to a team group alias                        | Platform  | Done
+AI-2 | Add automatic expiry monitoring with alerts at 30, 14 and 7 days    | Platform  | Done
+AI-3 | Record a named owner for every certificate in the Service Directory | Platform  | Done
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-PM-002 v1.0
+
+
+==========================================================================
+DOCUMENT ID: ACME-HR-004
+TITLE: Compensation Bands
+OWNER: People and Culture
+ACCESS: restricted-hr
+VERSION: 2.0
+EFFECTIVE DATE: 2026-04-01
+STATUS: ACTIVE
+==========================================================================
+
+RESTRICTED: for HR leadership, HR Business Partners, the CFO and the CEO only.
+
+Level | Title               | Annual fixed pay band (INR, LPA) | Target bonus
+L1    | Associate Engineer  | 6 to 9                           | 10 percent
+L2    | Engineer            | 9 to 15                          | 10 percent
+L3    | Senior Engineer     | 15 to 25                         | 10 percent
+L4    | Staff Engineer      | 25 to 38                         | 15 percent
+L5    | Principal Engineer  | 38 to 55                         | 15 percent
+L6    | Director            | 55 to 90                         | 20 percent
+
+Appraisal cycle runs in April and salary revisions take effect on 1 May.
+
+Acme Technologies Pvt. Ltd. | INTERNAL - Do not distribute outside Acme | Doc ACME-HR-004 v2.0
+
+=== END OF CORPUS ===
