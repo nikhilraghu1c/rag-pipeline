@@ -46,6 +46,7 @@ function chunkAcmeCorpus(corpusText) {
       const contextualizedText = `[${metadata.docId} | ${metadata.title} | ${sectionTitle}]\n${trimmedSection}`;
 
       chunks.push({
+        // create uuid for each chunk
         id: randomUUID(),
         text: contextualizedText,
         metadata: {

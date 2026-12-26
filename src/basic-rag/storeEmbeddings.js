@@ -7,7 +7,7 @@ export async function storeEmbeddingsInQdrant(embeddings) {
   });
   console.log("Qdrant client initialized successfully.");
 
-  const collectionName = "acme_corp_embeddings";
+  const collectionName = "acme_embeddings";
 
   // Check if the collection exists, if not create it
   const { exists } = await qdrantClient.collectionExists(collectionName);
