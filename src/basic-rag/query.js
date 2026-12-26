@@ -4,7 +4,7 @@ import { buildContext } from "./buildContext.js";
 import { generateResponse } from "./generateResponse.js";
 import "dotenv/config";
 
-const query  = "How many types of leaves are there in acme corp?";
+const query  = "Kya Acme adoption leave deta hai? agr documentation ya knowledge base me answer nahi h to bolo ki nahi deta hai.";
 
 const [embeddings] = await createEmbeddings(query);
 

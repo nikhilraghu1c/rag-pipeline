@@ -61,9 +61,3 @@ function chunkAcmeCorpus(corpusText) {
 }
 
 export { chunkAcmeCorpus };
-
-// Example usage:
-// import fs from "fs";
-// const rawCorpus = fs.readFileSync("acme_kb.txt", "utf-8");
-// const vectorReadyChunks = chunkAcmeCorpus(rawCorpus);
-// console.log(vectorReadyChunks[0]);

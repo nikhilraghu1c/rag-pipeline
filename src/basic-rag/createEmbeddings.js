@@ -1,16 +1,17 @@
 import { OpenAI } from "openai";
 import { GoogleGenAI } from "@google/genai";
+import { VECTOR_DIMENSION , GEMINI_EMBEDDING_MODEL, OPENAI_EMBEDDING_MODEL} from "./config.js";
 
 async function createEmbeddings(chunks) {
   const ai = new GoogleGenAI({
     apiKey: process.env.GEMINI_API_KEY,
   });
   const response = await ai.models.embedContent({
-    model: "gemini-embedding-001",
+    model: GEMINI_EMBEDDING_MODEL,
     contents: chunks,
     config: {
       taskType: "RETRIEVAL_DOCUMENT", // Optimizes vector for RAG document storage
-      outputDimensionality: 1536, // Matches OpenAI's 1536 (supports 128 to 3072)
+      outputDimensionality: VECTOR_DIMENSION, // Matches OpenAI's 1536 (supports 128 to 3072)
     },
   });
   return response.embeddings; // Raw float array
@@ -26,11 +27,11 @@ async function createEmbeddingswithGemini(chunks) {
   // Do only for first 2 chunks for testing
   for (const chunk of chunks) {
     const response = await ai.models.embedContent({
-      model: "gemini-embedding-001",
+      model: GEMINI_EMBEDDING_MODEL,
       contents: chunk.text,
       config: {
         taskType: "RETRIEVAL_DOCUMENT", // Optimizes vector for RAG document storage
-        outputDimensionality: 1536, // Matches OpenAI's 1536 (supports 128 to 3072)
+        outputDimensionality: VECTOR_DIMENSION, // Matches OpenAI's 1536 (supports 128 to 3072)
       },
     });
 
@@ -52,9 +53,9 @@ async function createEmbeddingswithOpenAI(chunks) {
 
   for (const chunk of chunks) {
     const response = await openai.embeddings.create({
-      model: "text-embedding-3-small",
+      model: OPENAI_EMBEDDING_MODEL,
       input: chunk.text,
-      dimensions: 1536,
+      dimensions: VECTOR_DIMENSION,
       encoding_format: "float",
     });
 
